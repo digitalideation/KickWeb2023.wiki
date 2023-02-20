@@ -43,3 +43,6 @@ Alle machen einen Input, entweder eine Repetition oder sie stellen ein neues Kon
 
 Aufgabe auf 28.2.: Auswahl eines Magazins und eine erste Seite (mit Bildern, Titel, Text) auswählen und so genau wie möglich aufbauen.
 Spaltenlayout etc. wird noch nicht klappen, aber Schriften, Farben, Abstände, Ausrichtungen übernehmen.
+
+
+[![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](http://opensource.org/licenses/MIT)
