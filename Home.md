@@ -1,1 +1,45 @@
-Welcome to the KickWeb2023 wiki!
+# Herzlich Willkommen zum Modul KickWeb 2023
+
+<a href="https://docs.google.com/spreadsheets/d/1wc70I2caWKp1mfGnffvGEju1ccaja3cMrAf2Wu9NzE4/edit?usp=sharing" target="_blank">Live Agenda (due to changes)</a>
+
+<a href="https://github.com/digitalideation/kickweb" target="_blank">Projekte 2022 und 2021 </a>
+
+## Time- and Media Travelling 
+* https://archive.org/details/magazine_rack
+
+
+## Aufgabe
+* Wahl eines Mediums aus dem Archiv
+* Transformation in Etappen in eine 
+* 3 Sprints: (1.identisch, 2.fluide/responsive mit Navigationskonzept, 3.Integration von Animation/Interaktion, Storytelling)
+
+## Where to take it
+* https://solar.lowtechmagazine.com/
+* https://12.berlinbiennale.de/de/
+* https://arka.video/
+* https://kunstverein-leipzig.org/
+
+Anforderungen: <br/>
+Übersetzung ins Medium Web, Responsiveness, Navigationskonzept, Animation
+
+## Organisation Zusammenfassungen und Repetition
+Alle machen einen Input, entweder eine Repetition oder sie stellen ein neues Konzept vor. Einschreiben auf der <a href="https://docs.google.com/spreadsheets/d/1wc70I2caWKp1mfGnffvGEju1ccaja3cMrAf2Wu9NzE4/edit?usp=sharing" target="_blank">Agenda</a> möglich.
+
+
+
+## Bewertung
+1. Qualität der Übungen und Sprint 1, 2 (Kriterium zählt doppelt, max. 20 Punkte). Punktezahl basiert auf Fortschritts-/Prozesskontrolle.
+2. Bewertung der Schlussabgabe Sprint 3 (Kriterium zählt doppelt, max. 20 Punkte). 
+3. Qualität der Gestaltung und Experimentierfreudigkeit mit den technischen Mitteln (max. 10 Punkte).
+(Total max. 50 Punkte)
+
+* 80% Anwesenheit
+* Inhaltlicher Beitrag
+
+## Unterlagen
+## Tag1
+* <a href="V1-morgen.md">Erste Veranstaltung, HTML und CSS Basics, Editoren </a>
+* <a href="V1-nachmittag.md">Fonts, Masseinheiten, Verlinkung (Pfade), Images einbinden </a>
+
+Aufgabe auf 28.2.: Auswahl eines Magazins und eine erste Seite (mit Bildern, Titel, Text) auswählen und so genau wie möglich aufbauen.
+Spaltenlayout etc. wird noch nicht klappen, aber Schriften, Farben, Abstände, Ausrichtungen übernehmen.
