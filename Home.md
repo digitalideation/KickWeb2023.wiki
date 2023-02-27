@@ -36,13 +36,21 @@ Alle machen einen Input, entweder eine Repetition oder sie stellen ein neues Kon
 * 80% Anwesenheit
 * Inhaltlicher Beitrag
 
+***
+
 ## Unterlagen
 ## Tag1
 * <a href="V1-morgen.md">Erste Veranstaltung, HTML und CSS Basics, Editoren </a>
 * <a href="V1-nachmittag.md">Fonts, Masseinheiten, Verlinkung (Pfade), Images einbinden </a>
 
 Aufgabe auf 28.2.: Auswahl eines Magazins und eine erste Seite (mit Bildern, Titel, Text) auswählen und so genau wie möglich aufbauen.
-Spaltenlayout etc. wird noch nicht klappen, aber Schriften, Farben, Abstände, Ausrichtungen übernehmen.
+Spaltenlayout etc. wird noch nicht klappen, aber Schriften, Farben, Ausrichtungen übernehmen.
 
+## Tag2
+* <a href="V2-morgen.md">Block level, Inline Level, Document Flow, Box Model </a>
+* <a href="V2-nachmittag.md">Position Property</a>
+
+Abgabe Sprint 1, 6. März bis 24:00 auf Github: https://github.com/digitalideation/KickWeb2023 
+Euer Repo bestehend aus HTML, CSS -- Diejenigen einzelnen Seiten aus PDF extrahieren, die ihr als Vorlage genommen habt und mit abgeben. Bitte gebt nicht das ganze PDF ab (zu schwer). 
 
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](http://opensource.org/licenses/MIT)
