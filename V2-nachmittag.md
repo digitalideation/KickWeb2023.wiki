@@ -14,6 +14,7 @@ Use Case 1: Text Legende auf das Bild legen: https://www.w3schools.com/css/css_p
 Use Case 2: Navigation fixieren: https://www.w3schools.com/howto/howto_css_fixed_menu.asp 
 (Ihr findet im Beispiel die CSS Anweisung `float:left` für `.navbar a` -- ändert das auf `display:flex` für `.navbar`)
 
+*** 
 ## Hands-On
 Use Case 1: Ein Beispiel bauen, gibt es in deinem ausgewählten Magazin ein Beispiel (Text über Bild), das du nachbauen kannst? <br/>
 Use Case 2: Baue eine Navigation in deine Seite ein und fixiere sie.

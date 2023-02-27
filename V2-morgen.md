@@ -98,8 +98,6 @@ Card Layout mit flexbox bauen.
 
 *** 
 
-## Semantische Tags
-
 
 ## Hands-On
 Card Layout aus Magazin mit Flex bauen 

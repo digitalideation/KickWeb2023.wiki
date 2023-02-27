@@ -47,7 +47,7 @@ Aufgabe auf 28.2.: Auswahl eines Magazins und eine erste Seite (mit Bildern, Tit
 Spaltenlayout etc. wird noch nicht klappen, aber Schriften, Farben, Ausrichtungen übernehmen.
 
 ## Tag2
-* <a href="https://github.com/digitalideation/KickWeb2023/wiki/V2-morgen">Block level, Inline Level, Document Flow, Box Model </a>
+* <a href="https://github.com/digitalideation/KickWeb2023/wiki/V2-morgen">Block level, Inline Level, Document Flow, Box Model, Display Property </a>
 * <a href="https://github.com/digitalideation/KickWeb2023/wiki/V2-nachmittag">Position Property</a>
 
 Abgabe Sprint 1, 6. März bis 24:00 auf Github: https://github.com/digitalideation/KickWeb2023 
