@@ -40,8 +40,8 @@ Alle machen einen Input, entweder eine Repetition oder sie stellen ein neues Kon
 
 ## Unterlagen
 ## Tag1
-* <a href="V1-morgen.md">Erste Veranstaltung, HTML und CSS Basics, Editoren </a>
-* <a href="V1-nachmittag.md">Fonts, Masseinheiten, Verlinkung (Pfade), Images einbinden </a>
+* <a href="https://github.com/digitalideation/KickWeb2023/wiki/V1-morgen">Erste Veranstaltung, HTML und CSS Basics, Editoren </a>
+* <a href="https://github.com/digitalideation/KickWeb2023/wiki/V1-nachmittag">Fonts, Masseinheiten, Verlinkung (Pfade), Images einbinden </a>
 
 Aufgabe auf 28.2.: Auswahl eines Magazins und eine erste Seite (mit Bildern, Titel, Text) auswählen und so genau wie möglich aufbauen.
 Spaltenlayout etc. wird noch nicht klappen, aber Schriften, Farben, Ausrichtungen übernehmen.
