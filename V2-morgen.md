@@ -91,15 +91,12 @@ Seit mehr als 10 Jahren gibt es zwei neue Layout Konzepte, Flexbox und Grid. Wir
 `display:flex` wird dem Parent zugewiesen! Im Unterschied zu `display:inline` und `display:block` betrifft die Anweisung nicht das Verhalten des Elements selber, sondern das Verhalten der direkten Kinder! Probiere im obigen Beispiel die Anweisung `display:flex` dem Parent Element `<ul>` zuzuweisen. Die CSS `display` Anweisungen für das `<li>` Element kannst du löschen oder auskommentieren. 
 Was passiert nun? Wie unterscheidet sich das Layoutverhalten von der Version vorher?
 
-## Hands-On Exercise 
-Card Layout mit flexbox bauen.
-
 
 
 *** 
 
 
 ## Hands-On
-Card Layout aus Magazin mit Flex bauen 
-Seite mit Navigation bauen 
-Look and Feel passend zum Magazin
+* Card Layout aus Magazin mit Flex bauen 
+* Seite mit Navigation bauen 
+* Look and Feel passend zum Magazin
