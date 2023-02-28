@@ -41,7 +41,7 @@ Ein Block-Level-Element nimmt immer die gesamte verfügbare Breite ein (es erstr
 Ein Inline-Element beginnt nicht in einer neuen Zeile.
 Ein Inline-Element nimmt nur so viel Breite wie nötig in Anspruch.<br/>
 
-@Todo: Studiert diese Seite auf w3c und verschafft euch einen Überblick über einige Block-Level und Inline-Level Elemente.
+@Todo: Studiert <a href="https://www.w3schools.com/html/html_blocks.asp" target="_blank">diese Seite auf w3c</a> und verschafft euch einen Überblick über einige Block-Level und Inline-Level Elemente.
 
 
 
