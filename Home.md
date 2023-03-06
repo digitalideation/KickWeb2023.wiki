@@ -53,4 +53,10 @@ Spaltenlayout etc. wird noch nicht klappen, aber Schriften, Farben, Ausrichtunge
 Abgabe Sprint 1, 6. März bis 24:00 auf Github: https://github.com/digitalideation/KickWeb2023 
 Euer Repo bestehend aus HTML, CSS -- Diejenigen einzelnen Seiten aus PDF extrahieren, die ihr als Vorlage genommen habt und mit abgeben. Bitte gebt nicht das ganze PDF ab (zu schwer). 
 
+## Tag 3
+* <a href="https://github.com/digitalideation/KickWeb2023/wiki/V3-morgen">Raster, Flexbox </a>
+* <a href="https://github.com/digitalideation/KickWeb2023/wiki/V3-nachmittag">Viewport, Semantische Layoutbereiche</a>
+
+Aufgabe auf 13.3.: Entwurf Querformat Desktop, Hochformat IPad auf Figma/Indesign/Programm deiner Wahl. Flexiblen Raster entwickeln, Viewport und Scrolling beachten. Beginn Aufbau in HTML/CSS mit semantischen Layout Tags, flexiblen Proportionen und Flexbox. 
+
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](http://opensource.org/licenses/MIT)
