@@ -38,6 +38,17 @@ Alle machen einen Input, entweder eine Repetition oder sie stellen ein neues Kon
 
 ***
 
+## HTML und CSS Referenzen 
+W3C
+* https://www.w3schools.com/html/default.asp
+* https://www.w3schools.com/css/default.asp
+
+Mozilla
+* https://developer.mozilla.org/en-US/docs/Web/CSS
+* https://developer.mozilla.org/en-US/docs/Web/HTML
+
+***
+
 ## Unterlagen
 ## Tag1
 * <a href="https://github.com/digitalideation/KickWeb2023/wiki/V1-morgen">Erste Veranstaltung, HTML und CSS Basics, Editoren </a>
@@ -57,6 +68,11 @@ Euer Repo bestehend aus HTML, CSS -- Diejenigen einzelnen Seiten aus PDF extrahi
 * <a href="https://github.com/digitalideation/KickWeb2023/wiki/V3-morgen">Raster, Flexbox </a>
 * <a href="https://github.com/digitalideation/KickWeb2023/wiki/V3-nachmittag">Viewport, Semantische Layoutbereiche</a>
 
-Aufgabe auf 13.3.: Entwurf Querformat Desktop, Hochformat IPad auf Figma/Indesign/Programm deiner Wahl. Flexiblen Raster entwickeln, Viewport und Scrolling beachten. Beginn Aufbau in HTML/CSS mit semantischen Layout Tags, flexiblen Proportionen und Flexbox. 
+Aufgabe auf 13.3.: Entwurf Querformat Desktop, Hochformat IPad auf Figma/Indesign/Programm deiner Wahl. Flexiblen Raster entwickeln, Viewport und Scrolling beachten.  
+
+## Tag 4
+* <a href="https://github.com/digitalideation/KickWeb2023/wiki/V4">Media Queries, Responsives Menü mit media queries, img tag und media queries</a>
+
+Aufgabe auf 21.3.: Aufbau von 2 (bis 3) Layoutseiten des eigenen Entwurfs mit Flexbox. Integration Menü (noch ohne media queries)
 
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](http://opensource.org/licenses/MIT)
