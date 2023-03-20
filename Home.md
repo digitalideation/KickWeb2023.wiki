@@ -75,4 +75,11 @@ Aufgabe auf 13.3.: Entwurf Querformat Desktop, Hochformat IPad auf Figma/Indesig
 
 Aufgabe auf 21.3.: Aufbau von 2 (bis 3) Layoutseiten des eigenen Entwurfs mit Flexbox. Integration Menü (noch ohne media queries)
 
+## Tag 5
+* <a href="https://github.com/digitalideation/KickWeb2023/wiki/V5-morgen">CSS Grid</a>
+* <a href="https://github.com/digitalideation/KickWeb2023/wiki/V5-nachmittag">Sprint 2 Folderstruktur Projekt</a>
+
+Abgabe Sprint 2: Redesignte Version, Fluide und Responsive (2 bis 3 Seiten mit Navigation). 28.3. 12:00  <br/>
+Aufgabe auf 28.3. morgen: Projekt aufräumen und alles sauber verlinken. Links testen.<br/><br/>
+
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](http://opensource.org/licenses/MIT)
