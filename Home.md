@@ -82,4 +82,16 @@ Aufgabe auf 21.3.: Aufbau von 2 (bis 3) Layoutseiten des eigenen Entwurfs mit Fl
 Abgabe Sprint 2: Redesignte Version, Fluide und Responsive (2 bis 3 Seiten mit Navigation). 28.3. 12:00  <br/>
 Aufgabe auf 28.3. morgen: Projekt aufräumen und alles sauber verlinken. Links testen.<br/><br/>
 
+## Tag 6
+* <a href="https://github.com/digitalideation/KickWeb2023/wiki/V6-morgen">Projekt Deployment</a>
+* <a href="https://github.com/digitalideation/KickWeb2023/wiki/V6-nachmittag">Transform, Transition, Animation</a>
+
+Aufgabe auf 4.4.: Übungen Transform, Transition, Animation durcharbeiten<br/><br/>
+
+# Repos
+Kjartan Andres
+Juliana Abrantes: https://kickweb-juliana.netlify.app/ <br/>
+
+
+
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](http://opensource.org/licenses/MIT)
