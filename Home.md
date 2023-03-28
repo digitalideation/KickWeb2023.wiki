@@ -80,7 +80,7 @@ Aufgabe auf 21.3.: Aufbau von 2 (bis 3) Layoutseiten des eigenen Entwurfs mit Fl
 * <a href="https://github.com/digitalideation/KickWeb2023/wiki/V5-nachmittag">Sprint 2 Folderstruktur Projekt</a>
 
 Abgabe Sprint 2: Redesignte Version, Fluide und Responsive (2 bis 3 Seiten mit Navigation). 28.3. 12:00  <br/>
-Aufgabe auf 28.3. morgen: Projekt aufräumen und alles sauber verlinken. Links testen.<br/><br/>
+Aufgabe auf 28.3. morgen: Projekt aufräumen und alles sauber verlinken. Links testen.<br/>
 
 ## Tag 6
 * <a href="https://github.com/digitalideation/KickWeb2023/wiki/V6-morgen">Projekt Deployment</a>
@@ -88,10 +88,32 @@ Aufgabe auf 28.3. morgen: Projekt aufräumen und alles sauber verlinken. Links t
 
 Aufgabe auf 4.4.: Übungen Transform, Transition, Animation durcharbeiten<br/><br/>
 
-# Repos
-Kjartan Andres
-Juliana Abrantes: https://kickweb-juliana.netlify.app/ <br/>
+# Student Repos
+* Ásgeirsson Kjartan Andrés: https://kjartansprint2.netlify.app/ 
 
+* Hoyos Fuentes Perla: https://thecreationclub.netlify.app/ 
+
+* Ineichen Manuel: https://manuelini-disc.netlify.app 
+
+* Jonsson Jennifer: https://kickweb-jenny.netlify.app/
+
+* Linggi Nadja: https://new-atari-user.netlify.app/
+
+* Martin Kohler Lea:  https://kickweb-leamartin.netlify.app/
+
+* Neves Abrantes Juliana:https://kickweb-juliana.netlify.app/
+
+* Saladin Anna: https://the-art-of-film.netlify.app 
+
+* Schneider Valérie:  https://kickweb-valerie.netlify.app 
+
+* Stritzke Tabea 
+
+* Ulrich Fabio: https://fabio-smash-hits.netlify.app/ 
+
+* von Burg Vivien Cecilie: https://viiivo-sprint2.netlify.app
+
+* Yaremchuk Sofiia:  https://kickweb-sofiia.netlify.app/
 
 
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](http://opensource.org/licenses/MIT)
