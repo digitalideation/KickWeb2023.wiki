@@ -365,6 +365,9 @@ Welche Eigenschaften willst du animieren? Farbe, Transparenz, Position?
 
 
 ## Aufgabe auf 4. April
+Diese Seite und die Übungen durcharbeiten.
+
+## Sprint 3
 Eine Mikro-Animation für das eigene Projekt entwickeln (Typo, Bild, Aufbau von Layout Elementen). 
 Es kann etwas sehr einfaches sein. 
 * https://codepen.io/P1N2O/pen/pyBNzX
