@@ -90,7 +90,7 @@ Aufgabe auf 4.4.: Übungen Transform, Transition, Animation durcharbeiten<br/><b
 
 ## Tag 7
 * <a href="https://github.com/digitalideation/KickWeb2023/wiki/V7">DOM, JavaScript, Trigger CSS Animation mit JavaScript über HTML Event</a>
-* Tipps Präsentation
+* Tipps Präsentation unter Tag 8 verlinkt
 
 
 Aufgabe auf 11.4. Mittag: Schlussabgabe, alle Sprints<br/>
