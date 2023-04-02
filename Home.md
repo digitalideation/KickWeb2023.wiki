@@ -88,32 +88,55 @@ Aufgabe auf 28.3. morgen: Projekt aufräumen und alles sauber verlinken. Links t
 
 Aufgabe auf 4.4.: Übungen Transform, Transition, Animation durcharbeiten<br/><br/>
 
-# Student Repos
-* Ásgeirsson Kjartan Andrés: https://kjartansprint2.netlify.app/ 
+## Tag 7
+* <a href="https://github.com/digitalideation/KickWeb2023/wiki/V7">DOM, JavaScript, Trigger CSS Animation mit JavaScript über HTML Event</a>
+* Tipps Präsentation
 
-* Hoyos Fuentes Perla: https://thecreationclub.netlify.app/ 
+
+Aufgabe auf 11.4. Mittag: Schlussabgabe, alle Sprints<br/>
+Präsentation vorbereiten<br/>
+
+## Tag 8, Abschluss
+* <a href="https://github.com/digitalideation/KickWeb2023/wiki/V8">Präsentation vorbereiten :muscle: :boom: </a>
+
+# Student Repos
+* Ásgeirsson Kjartan Andrés: https://kjartansprint2.netlify.app/ <br/>
+Github: https://github.com/Kjertls/KickWeb_Sprint2
+
+* Hoyos Fuentes Perla: https://thecreationclub.netlify.app/ <br/>
+Github: https://github.com/luurla/KickWeb-Perla.git
 
 * Ineichen Manuel: https://manuelini-disc.netlify.app 
 
-* Jonsson Jennifer: https://kickweb-jenny.netlify.app/
+* Jonsson Jennifer: https://kickweb-jenny.netlify.app/ <br/>
+Github: https://github.com/jenss0n/KickWeb
 
-* Linggi Nadja: https://new-atari-user.netlify.app/
+* Linggi Nadja: https://new-atari-user.netlify.app/ <br/>
+Github: https://github.com/Naljn/KickWeb.git
 
-* Martin Kohler Lea:  https://kickweb-leamartin.netlify.app/
+* Martin Kohler Lea:  https://kickweb-leamartin.netlify.app/ <br/>
+Github: https://github.com/animazosa/Kickweb
 
-* Neves Abrantes Juliana:https://kickweb-juliana.netlify.app/
+* Neves Abrantes Juliana:https://kickweb-juliana.netlify.app/ <br/>
+Github: https://github.com/juliananev/KickWeb
 
-* Saladin Anna: https://the-art-of-film.netlify.app 
+* Saladin Anna: https://the-art-of-film.netlify.app <br/>
+Github: https://github.com/Garfan18/KickWeb.git
 
-* Schneider Valérie:  https://kickweb-valerie.netlify.app 
+* Schneider Valérie:  https://kickweb-valerie.netlify.app <br/>
+Github: https://github.com/anyxblack/KickWeb.git
 
-* Stritzke Tabea 
+* Stritzke Tabea: https://black-white-photography.netlify.app/ <br/>
+Github: https://github.com/Tabstle/KickWeb
 
-* Ulrich Fabio: https://fabio-smash-hits.netlify.app/ 
+* Ulrich Fabio: https://fabio-smash-hits.netlify.app/ <br/>
+Github: https://github.com/FauFauXD/kickstartTest
 
-* von Burg Vivien Cecilie: https://viiivo-sprint2.netlify.app
+* von Burg Vivien Cecilie: https://viiivo-sprint2.netlify.app <br/>
+Github: https://github.com/viiivo/KICKSTARTWEB.git
 
-* Yaremchuk Sofiia:  https://kickweb-sofiia.netlify.app/
+* Yaremchuk Sofiia:  https://kickweb-sofiia.netlify.app/ <br/>
+Github: https://github.com/nurxis/KickWeb
 
 
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](http://opensource.org/licenses/MIT)
