@@ -106,7 +106,7 @@ Github: https://github.com/Kjertls/KickWeb_Sprint2
 * Hoyos Fuentes Perla: https://thecreationclub.netlify.app/ <br/>
 Github: https://github.com/luurla/KickWeb-Perla.git
 
-* Ineichen Manuel: https://manuelini-disc.netlify.app 
+* Ineichen Manuel: https://manuelini-disc.netlify.app/ <br/>
 Github: https://github.com/ManuelIni/KickWebFs23
 
 * Jonsson Jennifer: https://kickweb-jenny.netlify.app/ <br/>
