@@ -100,13 +100,14 @@ Präsentation vorbereiten<br/>
 * <a href="https://github.com/digitalideation/KickWeb2023/wiki/V8">Präsentation vorbereiten :muscle: :boom: </a>
 
 # Student Repos
-* Ásgeirsson Kjartan Andrés: https://kjartansprint2.netlify.app/ <br/>
-Github: https://github.com/Kjertls/KickWeb_Sprint2
+* Ásgeirsson Kjartan Andrés: https://kjartansprint3.netlify.app/ <br/>
+Github: https://github.com/Kjertls/KICKWEB_Sprint3
 
 * Hoyos Fuentes Perla: https://thecreationclub.netlify.app/ <br/>
 Github: https://github.com/luurla/KickWeb-Perla.git
 
-* Ineichen Manuel: https://manuelini-disc.netlify.app 
+* Ineichen Manuel: https://manuelini-disc.netlify.app  <br/>
+Github: https://github.com/ManuelIni/KickWebFs23
 
 * Jonsson Jennifer: https://kickweb-jenny.netlify.app/ <br/>
 Github: https://github.com/jenss0n/KickWeb
