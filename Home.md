@@ -108,8 +108,6 @@ Github: https://github.com/luurla/KickWeb-Perla.git
 
 * Ineichen Manuel: https://manuelini-disc.netlify.app/ <br/>
 Github: https://github.com/ManuelIni/KickWebFs23
-* Ineichen Manuel: https://manuelini-disc.netlify.app  <br/>
-Github: https://github.com/ManuelIni/KickWebFs23
 
 * Jonsson Jennifer: https://kickweb-jenny.netlify.app/ <br/>
 Github: https://github.com/jenss0n/KickWeb
