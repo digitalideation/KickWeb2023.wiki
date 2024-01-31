@@ -10,7 +10,7 @@
 
 ## Aufgabe
 * Wahl eines Mediums aus dem Archiv
-* Transformation in Etappen in eine 
+* Transformation in Etappen in eine Webapplikation
 * 3 Sprints: (1.identisch, 2.fluide/responsive mit Navigationskonzept, 3.Integration von Animation/Interaktion, Storytelling)
 
 ## Where to take it
